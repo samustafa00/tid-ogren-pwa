@@ -1,0 +1,1532 @@
+{
+  "schemaVersion": "tid-reference-data/v1",
+  "generatedAt": "2026-04-26T16:23:53.511Z",
+  "sourcePolicy": {
+    "source": "isaretce",
+    "permission": true,
+    "usage": "reference_data",
+    "note": "Bu icerikler ogretici/ipucu ve baslangic sablonu olarak ayrilir; ana model verisi olarak tek basina kullanilmaz."
+  },
+  "references": [
+    {
+      "id": "isaretce-unite_1_okulun_bolumleri-bahce-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Bahçe",
+      "unitId": "Ünite_1_Okulun_Bölümleri",
+      "stageId": 0,
+      "mediaPath": "/gifs/bahce_1.gif",
+      "mediaType": "gif",
+      "description": "Bahçe isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "kapali",
+            "acik",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.434,
+            "y": 0.413
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_1_okulun_bolumleri-kantin-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Kantin",
+      "unitId": "Ünite_1_Okulun_Bölümleri",
+      "stageId": 0,
+      "mediaPath": "/gifs/kantin_1.gif",
+      "mediaType": "gif",
+      "description": "Kantin isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "kapali",
+            "kapali",
+            "kapali",
+            "kapali",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.437,
+            "y": 0.413
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_1_okulun_bolumleri-kantin-2",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Kantin",
+      "unitId": "Ünite_1_Okulun_Bölümleri",
+      "stageId": 1,
+      "mediaPath": "/gifs/kantin_2.gif",
+      "mediaType": "gif",
+      "description": "Kantin isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "kapali",
+            "kapali",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.359,
+            "y": 0.486
+          },
+          "eller_arasi_mesafe": 0.272
+        },
+        {
+          "parmaklar": [
+            "acik",
+            "kapali",
+            "kapali",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.63,
+            "y": 0.507
+          },
+          "eller_arasi_mesafe": 0.272
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_1_okulun_bolumleri-mudur-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Müdür",
+      "unitId": "Ünite_1_Okulun_Bölümleri",
+      "stageId": 0,
+      "mediaPath": "/gifs/mudur_1.gif",
+      "mediaType": "gif",
+      "description": "Müdür isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "acik",
+            "kapali",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.356,
+            "y": 0.384
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_1_okulun_bolumleri-mudur-2",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Müdür",
+      "unitId": "Ünite_1_Okulun_Bölümleri",
+      "stageId": 1,
+      "mediaPath": "/gifs/mudur_2.gif",
+      "mediaType": "gif",
+      "description": "Müdür isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "kapali",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.242,
+            "y": 0.305
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_1_okulun_bolumleri-okul-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Okul",
+      "unitId": "Ünite_1_Okulun_Bölümleri",
+      "stageId": 0,
+      "mediaPath": "/gifs/okul_1.gif",
+      "mediaType": "gif",
+      "description": "Okul isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "kapali",
+            "acik",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.409,
+            "y": 0.437
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_1_okulun_bolumleri-okul-2",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Okul",
+      "unitId": "Ünite_1_Okulun_Bölümleri",
+      "stageId": 1,
+      "mediaPath": "/gifs/okul_2.gif",
+      "mediaType": "gif",
+      "description": "Okul isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "kapali",
+            "acik",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.436,
+            "y": 0.457
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_1_okulun_bolumleri-sira-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Sıra",
+      "unitId": "Ünite_1_Okulun_Bölümleri",
+      "stageId": 0,
+      "mediaPath": "/gifs/sira_1.gif",
+      "mediaType": "gif",
+      "description": "Sıra isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "kapali",
+            "acik",
+            "acik",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.419,
+            "y": 0.548
+          },
+          "eller_arasi_mesafe": 0.209
+        },
+        {
+          "parmaklar": [
+            "kapali",
+            "acik",
+            "acik",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.626,
+            "y": 0.583
+          },
+          "eller_arasi_mesafe": 0.209
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_1_okulun_bolumleri-sira-2",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Sıra",
+      "unitId": "Ünite_1_Okulun_Bölümleri",
+      "stageId": 1,
+      "mediaPath": "/gifs/sira_2.gif",
+      "mediaType": "gif",
+      "description": "Sıra isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "kapali",
+            "acik",
+            "acik",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.344,
+            "y": 0.534
+          },
+          "eller_arasi_mesafe": 0.427
+        },
+        {
+          "parmaklar": [
+            "kapali",
+            "acik",
+            "acik",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.762,
+            "y": 0.622
+          },
+          "eller_arasi_mesafe": 0.427
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_1_okulun_bolumleri-tuvalet-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Tuvalet",
+      "unitId": "Ünite_1_Okulun_Bölümleri",
+      "stageId": 0,
+      "mediaPath": "/gifs/tuvalet_1.gif",
+      "mediaType": "gif",
+      "description": "Tuvalet isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "kapali",
+            "kapali",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.208,
+            "y": 0.387
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_1_okulun_bolumleri-ogrenci-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Öğrenci",
+      "unitId": "Ünite_1_Okulun_Bölümleri",
+      "stageId": 0,
+      "mediaPath": "/gifs/ogrenci_1.gif",
+      "mediaType": "gif",
+      "description": "Öğrenci isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "kapali",
+            "acik",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.377,
+            "y": 0.438
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_1_okulun_bolumleri-ogrenci-2",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Öğrenci",
+      "unitId": "Ünite_1_Okulun_Bölümleri",
+      "stageId": 1,
+      "mediaPath": "/gifs/ogrenci_2.gif",
+      "mediaType": "gif",
+      "description": "Öğrenci isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "kapali",
+            "acik",
+            "kapali",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.473,
+            "y": 0.717
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_1_okulun_bolumleri-ogretmen-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Öğretmen",
+      "unitId": "Ünite_1_Okulun_Bölümleri",
+      "stageId": 0,
+      "mediaPath": "/gifs/ogretmen_1.gif",
+      "mediaType": "gif",
+      "description": "Öğretmen isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "kapali",
+            "acik",
+            "kapali",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.365,
+            "y": 0.466
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_1_okulun_bolumleri-idare-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "İdare",
+      "unitId": "Ünite_1_Okulun_Bölümleri",
+      "stageId": 0,
+      "mediaPath": "/gifs/idare_1.gif",
+      "mediaType": "gif",
+      "description": "İdare isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "acik",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.497,
+            "y": 0.465
+          },
+          "eller_arasi_mesafe": 0.184
+        },
+        {
+          "parmaklar": [
+            "acik",
+            "acik",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.681,
+            "y": 0.451
+          },
+          "eller_arasi_mesafe": 0.184
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_2_gunluk_konusmalar-adin_ne-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Adın Ne",
+      "unitId": "Ünite_2_Günlük_Konuşmalar",
+      "stageId": 0,
+      "mediaPath": "/gifs/adin_ne_1.gif",
+      "mediaType": "gif",
+      "description": "Adın Ne isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "kapali",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.464,
+            "y": 0.551
+          },
+          "eller_arasi_mesafe": 0.178
+        },
+        {
+          "parmaklar": [
+            "acik",
+            "kapali",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.641,
+            "y": 0.54
+          },
+          "eller_arasi_mesafe": 0.178
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_2_gunluk_konusmalar-evet-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Evet",
+      "unitId": "Ünite_2_Günlük_Konuşmalar",
+      "stageId": 0,
+      "mediaPath": "/gifs/evet_1.gif",
+      "mediaType": "gif",
+      "description": "Evet isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "kapali",
+            "kapali",
+            "kapali",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.301,
+            "y": 0.823
+          },
+          "eller_arasi_mesafe": 0.455
+        },
+        {
+          "parmaklar": [
+            "acik",
+            "kapali",
+            "kapali",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.754,
+            "y": 0.774
+          },
+          "eller_arasi_mesafe": 0.455
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_2_gunluk_konusmalar-gelmek-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Gelmek",
+      "unitId": "Ünite_2_Günlük_Konuşmalar",
+      "stageId": 0,
+      "mediaPath": "/gifs/gelmek_1.gif",
+      "mediaType": "gif",
+      "description": "Gelmek isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "acik",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.424,
+            "y": 0.507
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_2_gunluk_konusmalar-gitmek-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Gitmek",
+      "unitId": "Ünite_2_Günlük_Konuşmalar",
+      "stageId": 0,
+      "mediaPath": "/gifs/gitmek_1.gif",
+      "mediaType": "gif",
+      "description": "Gitmek isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "acik",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.613,
+            "y": 0.363
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_2_gunluk_konusmalar-gule_gule-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Güle Güle",
+      "unitId": "Ünite_2_Günlük_Konuşmalar",
+      "stageId": 0,
+      "mediaPath": "/gifs/gule_gule_1.gif",
+      "mediaType": "gif",
+      "description": "Güle Güle isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "acik",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.257,
+            "y": 0.596
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_2_gunluk_konusmalar-gunaydin-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Günaydın",
+      "unitId": "Ünite_2_Günlük_Konuşmalar",
+      "stageId": 0,
+      "mediaPath": "/gifs/gunaydin_1.gif",
+      "mediaType": "gif",
+      "description": "Günaydın isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "kapali",
+            "kapali",
+            "kapali",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.427,
+            "y": 0.628
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_2_gunluk_konusmalar-hayir-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Hayır",
+      "unitId": "Ünite_2_Günlük_Konuşmalar",
+      "stageId": 0,
+      "mediaPath": "/gifs/hayir_1.gif",
+      "mediaType": "gif",
+      "description": "Hayır isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "acik",
+            "kapali",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.557,
+            "y": 0.61
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_2_gunluk_konusmalar-memnun_oldum-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Memnun Oldum",
+      "unitId": "Ünite_2_Günlük_Konuşmalar",
+      "stageId": 0,
+      "mediaPath": "/gifs/memnun_oldum_1.gif",
+      "mediaType": "gif",
+      "description": "Memnun Oldum isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "kapali",
+            "kapali",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.278,
+            "y": 0.768
+          },
+          "eller_arasi_mesafe": 0.474
+        },
+        {
+          "parmaklar": [
+            "kapali",
+            "kapali",
+            "acik",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.751,
+            "y": 0.755
+          },
+          "eller_arasi_mesafe": 0.474
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_2_gunluk_konusmalar-merhaba-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Merhaba",
+      "unitId": "Ünite_2_Günlük_Konuşmalar",
+      "stageId": 0,
+      "mediaPath": "/gifs/merhaba_1.gif",
+      "mediaType": "gif",
+      "description": "Merhaba isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "acik",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.311,
+            "y": 0.34
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_2_gunluk_konusmalar-merhaba-2",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Merhaba",
+      "unitId": "Ünite_2_Günlük_Konuşmalar",
+      "stageId": 1,
+      "mediaPath": "/gifs/merhaba_2.gif",
+      "mediaType": "gif",
+      "description": "Merhaba isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "acik",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.23,
+            "y": 0.342
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_2_gunluk_konusmalar-merhaba-3",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Merhaba",
+      "unitId": "Ünite_2_Günlük_Konuşmalar",
+      "stageId": 2,
+      "mediaPath": "/gifs/merhaba_3.gif",
+      "mediaType": "gif",
+      "description": "Merhaba isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "acik",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.311,
+            "y": 0.34
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_2_gunluk_konusmalar-nasilsin-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Nasılsın",
+      "unitId": "Ünite_2_Günlük_Konuşmalar",
+      "stageId": 0,
+      "mediaPath": "/gifs/nasilsin_1.gif",
+      "mediaType": "gif",
+      "description": "Nasılsın isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "kapali",
+            "acik",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.285,
+            "y": 0.681
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_2_gunluk_konusmalar-tesekkur_ederim-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Teşekkür Ederim",
+      "unitId": "Ünite_2_Günlük_Konuşmalar",
+      "stageId": 0,
+      "mediaPath": "/gifs/tesekkur_ederim_1.gif",
+      "mediaType": "gif",
+      "description": "Teşekkür Ederim isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "acik",
+            "acik",
+            "acik",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.453,
+            "y": 0.51
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_2_gunluk_konusmalar-iyi_aksamlar-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "İyi Akşamlar",
+      "unitId": "Ünite_2_Günlük_Konuşmalar",
+      "stageId": 0,
+      "mediaPath": "/gifs/iyi_aksamlar_1.gif",
+      "mediaType": "gif",
+      "description": "İyi Akşamlar isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "kapali",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.384,
+            "y": 0.604
+          },
+          "eller_arasi_mesafe": 0.298
+        },
+        {
+          "parmaklar": [
+            "kapali",
+            "kapali",
+            "kapali",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.681,
+            "y": 0.628
+          },
+          "eller_arasi_mesafe": 0.298
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_2_gunluk_konusmalar-iyiyim-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "İyiyim",
+      "unitId": "Ünite_2_Günlük_Konuşmalar",
+      "stageId": 0,
+      "mediaPath": "/gifs/iyiyim_1.gif",
+      "mediaType": "gif",
+      "description": "İyiyim isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "acik",
+            "acik",
+            "acik",
+            "acik"
+          ],
+          "konum": {
+            "x": 0.257,
+            "y": 0.706
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_2_gunluk_konusmalar-iyiyim-2",
+      "source": "isaretce",
+      "permission": true,
+      "label": "İyiyim",
+      "unitId": "Ünite_2_Günlük_Konuşmalar",
+      "stageId": 1,
+      "mediaPath": "/gifs/iyiyim_2.gif",
+      "mediaType": "gif",
+      "description": "İyiyim isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "acik",
+            "kapali",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.35,
+            "y": 0.614
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_3_ailem_ve_evim-anne-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Anne",
+      "unitId": "Ünite_3_Ailem_ve_Evim",
+      "stageId": 0,
+      "mediaPath": "/gifs/anne_1.gif",
+      "mediaType": "gif",
+      "description": "Anne isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "acik",
+            "acik",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.525,
+            "y": 0.604
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_3_ailem_ve_evim-anne-2",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Anne",
+      "unitId": "Ünite_3_Ailem_ve_Evim",
+      "stageId": 1,
+      "mediaPath": "/gifs/anne_2.gif",
+      "mediaType": "gif",
+      "description": "Anne isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false,
+      "legacyTemplate": [
+        {
+          "parmaklar": [
+            "acik",
+            "acik",
+            "kapali",
+            "kapali",
+            "kapali"
+          ],
+          "konum": {
+            "x": 0.361,
+            "y": 0.651
+          },
+          "eller_arasi_mesafe": -1
+        }
+      ]
+    },
+    {
+      "id": "isaretce-unite_4_hayvanlar_ve_bitkiler-kedi-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Kedi",
+      "unitId": "Ünite_4_Hayvanlar_ve_Bitkiler",
+      "stageId": 0,
+      "mediaPath": "/gifs/kedi_1.gif",
+      "mediaType": "gif",
+      "description": "Kedi isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_4_hayvanlar_ve_bitkiler-kopek-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Köpek",
+      "unitId": "Ünite_4_Hayvanlar_ve_Bitkiler",
+      "stageId": 0,
+      "mediaPath": "/gifs/kopek_1.gif",
+      "mediaType": "gif",
+      "description": "Köpek isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_4_hayvanlar_ve_bitkiler-kus-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Kuş",
+      "unitId": "Ünite_4_Hayvanlar_ve_Bitkiler",
+      "stageId": 0,
+      "mediaPath": "/gifs/kus_1.gif",
+      "mediaType": "gif",
+      "description": "Kuş isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_4_hayvanlar_ve_bitkiler-agac-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Ağaç",
+      "unitId": "Ünite_4_Hayvanlar_ve_Bitkiler",
+      "stageId": 0,
+      "mediaPath": "/gifs/agac_1.gif",
+      "mediaType": "gif",
+      "description": "Ağaç isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_4_hayvanlar_ve_bitkiler-cicek-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Çiçek",
+      "unitId": "Ünite_4_Hayvanlar_ve_Bitkiler",
+      "stageId": 0,
+      "mediaPath": "/gifs/cicek_1.gif",
+      "mediaType": "gif",
+      "description": "Çiçek isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_4_hayvanlar_ve_bitkiler-balik-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Balık",
+      "unitId": "Ünite_4_Hayvanlar_ve_Bitkiler",
+      "stageId": 0,
+      "mediaPath": "/gifs/balik_1.gif",
+      "mediaType": "gif",
+      "description": "Balık isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_5_yiyecek_ve_icecekler-su-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Su",
+      "unitId": "Ünite_5_Yiyecek_ve_İçecekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/su_1.gif",
+      "mediaType": "gif",
+      "description": "Su isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_5_yiyecek_ve_icecekler-ekmek-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Ekmek",
+      "unitId": "Ünite_5_Yiyecek_ve_İçecekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/ekmek_1.gif",
+      "mediaType": "gif",
+      "description": "Ekmek isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_5_yiyecek_ve_icecekler-cay-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Çay",
+      "unitId": "Ünite_5_Yiyecek_ve_İçecekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/cay_1.gif",
+      "mediaType": "gif",
+      "description": "Çay isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_5_yiyecek_ve_icecekler-kahve-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Kahve",
+      "unitId": "Ünite_5_Yiyecek_ve_İçecekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/kahve_1.gif",
+      "mediaType": "gif",
+      "description": "Kahve isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_5_yiyecek_ve_icecekler-elma-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Elma",
+      "unitId": "Ünite_5_Yiyecek_ve_İçecekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/elma_1.gif",
+      "mediaType": "gif",
+      "description": "Elma isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_5_yiyecek_ve_icecekler-yemek-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Yemek",
+      "unitId": "Ünite_5_Yiyecek_ve_İçecekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/yemek_1.gif",
+      "mediaType": "gif",
+      "description": "Yemek isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_6_giyecekler-ayakkabi-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Ayakkabı",
+      "unitId": "Ünite_6_Giyecekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/ayakkabi_1.gif",
+      "mediaType": "gif",
+      "description": "Ayakkabı isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_6_giyecekler-elbise-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Elbise",
+      "unitId": "Ünite_6_Giyecekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/elbise_1.gif",
+      "mediaType": "gif",
+      "description": "Elbise isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_6_giyecekler-pantolon-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Pantolon",
+      "unitId": "Ünite_6_Giyecekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/pantolon_1.gif",
+      "mediaType": "gif",
+      "description": "Pantolon isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_6_giyecekler-gomlek-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Gömlek",
+      "unitId": "Ünite_6_Giyecekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/gomlek_1.gif",
+      "mediaType": "gif",
+      "description": "Gömlek isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_6_giyecekler-sapka-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Şapka",
+      "unitId": "Ünite_6_Giyecekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/sapka_1.gif",
+      "mediaType": "gif",
+      "description": "Şapka isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_7_meslekler-doktor-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Doktor",
+      "unitId": "Ünite_7_Meslekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/doktor_1.gif",
+      "mediaType": "gif",
+      "description": "Doktor isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_7_meslekler-polis-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Polis",
+      "unitId": "Ünite_7_Meslekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/polis_1.gif",
+      "mediaType": "gif",
+      "description": "Polis isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_7_meslekler-avukat-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Avukat",
+      "unitId": "Ünite_7_Meslekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/avukat_1.gif",
+      "mediaType": "gif",
+      "description": "Avukat isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_7_meslekler-muhendis-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Mühendis",
+      "unitId": "Ünite_7_Meslekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/muhendis_1.gif",
+      "mediaType": "gif",
+      "description": "Mühendis isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_7_meslekler-hemsire-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Hemşire",
+      "unitId": "Ünite_7_Meslekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/hemsire_1.gif",
+      "mediaType": "gif",
+      "description": "Hemşire isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_7_meslekler-ogretmen-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Öğretmen",
+      "unitId": "Ünite_7_Meslekler",
+      "stageId": 0,
+      "mediaPath": "/gifs/ogretmen_1.gif",
+      "mediaType": "gif",
+      "description": "Öğretmen isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_1_okulun_bolumleri-sinif-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Sınıf",
+      "unitId": "Ünite_1_Okulun_Bölümleri",
+      "stageId": 0,
+      "mediaPath": "/gifs/sinif_1.gif",
+      "mediaType": "gif",
+      "description": "Sınıf isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_1_okulun_bolumleri-tahta-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Tahta",
+      "unitId": "Ünite_1_Okulun_Bölümleri",
+      "stageId": 0,
+      "mediaPath": "/gifs/tahta_1.gif",
+      "mediaType": "gif",
+      "description": "Tahta isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_3_ailem_ve_evim-masa-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Masa",
+      "unitId": "Ünite_3_Ailem_ve_Evim",
+      "stageId": 0,
+      "mediaPath": "/gifs/masa_1.gif",
+      "mediaType": "gif",
+      "description": "Masa isareti icin Isaretce izinli referans icerigi.",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_3_ailem_ve_evim-baba-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Baba",
+      "unitId": "Ünite_3_Ailem_ve_Evim",
+      "stageId": 0,
+      "mediaPath": "/gifs/baba_1.gif",
+      "mediaType": "gif",
+      "description": "Baba isareti icin Isaretce izinli referans icerigi. Kaynak sayfa: https://isaretce.com/isaret/baba/",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_3_ailem_ve_evim-kardes-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Kardeş",
+      "unitId": "Ünite_3_Ailem_ve_Evim",
+      "stageId": 0,
+      "mediaPath": "/gifs/kardes_1.gif",
+      "mediaType": "gif",
+      "description": "Kardeş isareti icin Isaretce izinli referans icerigi. Kaynak sayfa: https://isaretce.com/isaret/kardes/",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_3_ailem_ve_evim-ev-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Ev",
+      "unitId": "Ünite_3_Ailem_ve_Evim",
+      "stageId": 0,
+      "mediaPath": "/gifs/ev_1.gif",
+      "mediaType": "gif",
+      "description": "Ev isareti icin Isaretce izinli referans icerigi. Kaynak sayfa: https://isaretce.com/isaret/ev/",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_3_ailem_ve_evim-oda-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Oda",
+      "unitId": "Ünite_3_Ailem_ve_Evim",
+      "stageId": 0,
+      "mediaPath": "/gifs/oda_1.gif",
+      "mediaType": "gif",
+      "description": "Oda isareti icin Isaretce izinli referans icerigi. Kaynak sayfa: https://isaretce.com/isaret/oda/",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_3_ailem_ve_evim-yatak-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Yatak",
+      "unitId": "Ünite_3_Ailem_ve_Evim",
+      "stageId": 0,
+      "mediaPath": "/gifs/yatak_1.gif",
+      "mediaType": "gif",
+      "description": "Yatak isareti icin Isaretce izinli referans icerigi. Kaynak sayfa: https://isaretce.com/isaret/yatak/",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    },
+    {
+      "id": "isaretce-unite_3_ailem_ve_evim-mutfak-1",
+      "source": "isaretce",
+      "permission": true,
+      "label": "Mutfak",
+      "unitId": "Ünite_3_Ailem_ve_Evim",
+      "stageId": 0,
+      "mediaPath": "/gifs/mutfak_1.gif",
+      "mediaType": "gif",
+      "description": "Mutfak isareti icin Isaretce izinli referans icerigi. Kaynak sayfa: https://isaretce.com/isaret/mutfak/",
+      "quality": "multi_frame",
+      "available": true,
+      "weakReference": false
+    }
+  ]
+}

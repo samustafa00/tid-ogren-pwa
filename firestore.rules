@@ -1,0 +1,26 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId} {
+      allow read: if true;
+
+      allow create: if request.auth != null
+        && request.auth.uid == userId
+        && request.resource.data.uid == userId
+        && request.resource.data.username is string
+        && request.resource.data.displayName is string
+        && request.resource.data.totalScore == 0
+        && request.resource.data.lives == 5;
+
+      allow update: if request.auth != null
+        && request.auth.uid == userId
+        && request.resource.data.username == resource.data.username
+        && request.resource.data.totalScore is number
+        && request.resource.data.totalScore >= resource.data.totalScore
+        && request.resource.data.lives is number
+        && request.resource.data.lives >= 0
+        && request.resource.data.lives <= 5;
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "tid-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run",
+    "validate:legacy": "node scripts/validate-dataset.mjs public/data/legacy/veri_seti_old.json",
+    "validate:dataset": "node scripts/validate-labels.mjs public/data/labels/sign_labels.json public/data/reference/isaretce_references.json",
+    "validate:references": "node scripts/validate-reference-data.mjs public/data/reference/isaretce_references.json",
+    "check:gifs": "node scripts/check-reference-media.mjs public/data/reference/isaretce_references.json public/gifs",
+    "migrate:dataset": "node scripts/migrate-reference-data.mjs veri_seti.json public/data",
+    "fetch:isaretce": "node scripts/fetch-isaretce-media.mjs public/data public/gifs",
+    "extract:references": "python training/extract_reference_landmarks.py --references public/data/reference/isaretce_references.json --out public/data/reference/isaretce_landmark_references.json"
+  },
+  "dependencies": {
+    "firebase": "^12.12.1",
+    "lucide-react": "^0.544.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.4",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7",
+    "vitest": "^3.2.4"
+  }
+}

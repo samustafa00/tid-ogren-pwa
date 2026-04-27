@@ -1,0 +1,20 @@
+{
+  "name": "TID Ogren",
+  "short_name": "TID",
+  "description": "Turk Isaret Dili icin kamera destekli ogrenme ve veri toplama PWA uygulamasi.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

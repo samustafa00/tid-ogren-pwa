@@ -1,0 +1,1335 @@
+{
+  "schemaVersion": "tid-sign-labels/v1",
+  "generatedAt": "2026-04-26T16:23:53.511Z",
+  "validation": {
+    "errors": [],
+    "warnings": [
+      "Ünite_4_Hayvanlar_ve_Bitkiler: bos unite.",
+      "Ünite_5_Yiyecek_ve_İçecekler: bos unite.",
+      "Ünite_6_Giyecekler: bos unite.",
+      "Ünite_7_Meslekler: bos unite."
+    ],
+    "emptyUnits": [
+      "Ünite_4_Hayvanlar_ve_Bitkiler",
+      "Ünite_5_Yiyecek_ve_İçecekler",
+      "Ünite_6_Giyecekler",
+      "Ünite_7_Meslekler"
+    ],
+    "unitCount": 7,
+    "wordCount": 23,
+    "stageCount": 32,
+    "validWordCount": 23
+  },
+  "units": [
+    {
+      "id": "Ünite_1_Okulun_Bölümleri",
+      "title": "Ünite 1 Okulun Bölümleri",
+      "empty": false,
+      "labels": [
+        {
+          "id": "unite_1_okulun_bolumleri-bahce",
+          "label": "Bahçe",
+          "unitId": "Ünite_1_Okulun_Bölümleri",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "kapali",
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.434,
+                  "y": 0.413
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_1_okulun_bolumleri-bahce-1"
+          ]
+        },
+        {
+          "id": "unite_1_okulun_bolumleri-kantin",
+          "label": "Kantin",
+          "unitId": "Ünite_1_Okulun_Bölümleri",
+          "stageCount": 2,
+          "isDynamic": true,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "kapali",
+                  "kapali",
+                  "kapali",
+                  "kapali",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.437,
+                  "y": 0.413
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ],
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "kapali",
+                  "kapali",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.359,
+                  "y": 0.486
+                },
+                "eller_arasi_mesafe": 0.272
+              },
+              {
+                "parmaklar": [
+                  "acik",
+                  "kapali",
+                  "kapali",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.63,
+                  "y": 0.507
+                },
+                "eller_arasi_mesafe": 0.272
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_1_okulun_bolumleri-kantin-1",
+            "isaretce-unite_1_okulun_bolumleri-kantin-2"
+          ]
+        },
+        {
+          "id": "unite_1_okulun_bolumleri-mudur",
+          "label": "Müdür",
+          "unitId": "Ünite_1_Okulun_Bölümleri",
+          "stageCount": 2,
+          "isDynamic": true,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "acik",
+                  "kapali",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.356,
+                  "y": 0.384
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ],
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "kapali",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.242,
+                  "y": 0.305
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_1_okulun_bolumleri-mudur-1",
+            "isaretce-unite_1_okulun_bolumleri-mudur-2"
+          ]
+        },
+        {
+          "id": "unite_1_okulun_bolumleri-okul",
+          "label": "Okul",
+          "unitId": "Ünite_1_Okulun_Bölümleri",
+          "stageCount": 2,
+          "isDynamic": true,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "kapali",
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.409,
+                  "y": 0.437
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ],
+            [
+              {
+                "parmaklar": [
+                  "kapali",
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.436,
+                  "y": 0.457
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_1_okulun_bolumleri-okul-1",
+            "isaretce-unite_1_okulun_bolumleri-okul-2"
+          ]
+        },
+        {
+          "id": "unite_1_okulun_bolumleri-sira",
+          "label": "Sıra",
+          "unitId": "Ünite_1_Okulun_Bölümleri",
+          "stageCount": 2,
+          "isDynamic": true,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "kapali",
+                  "acik",
+                  "acik",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.419,
+                  "y": 0.548
+                },
+                "eller_arasi_mesafe": 0.209
+              },
+              {
+                "parmaklar": [
+                  "kapali",
+                  "acik",
+                  "acik",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.626,
+                  "y": 0.583
+                },
+                "eller_arasi_mesafe": 0.209
+              }
+            ],
+            [
+              {
+                "parmaklar": [
+                  "kapali",
+                  "acik",
+                  "acik",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.344,
+                  "y": 0.534
+                },
+                "eller_arasi_mesafe": 0.427
+              },
+              {
+                "parmaklar": [
+                  "kapali",
+                  "acik",
+                  "acik",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.762,
+                  "y": 0.622
+                },
+                "eller_arasi_mesafe": 0.427
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_1_okulun_bolumleri-sira-1",
+            "isaretce-unite_1_okulun_bolumleri-sira-2"
+          ]
+        },
+        {
+          "id": "unite_1_okulun_bolumleri-tuvalet",
+          "label": "Tuvalet",
+          "unitId": "Ünite_1_Okulun_Bölümleri",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "kapali",
+                  "kapali",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.208,
+                  "y": 0.387
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_1_okulun_bolumleri-tuvalet-1"
+          ]
+        },
+        {
+          "id": "unite_1_okulun_bolumleri-ogrenci",
+          "label": "Öğrenci",
+          "unitId": "Ünite_1_Okulun_Bölümleri",
+          "stageCount": 2,
+          "isDynamic": true,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "kapali",
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.377,
+                  "y": 0.438
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ],
+            [
+              {
+                "parmaklar": [
+                  "kapali",
+                  "acik",
+                  "kapali",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.473,
+                  "y": 0.717
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_1_okulun_bolumleri-ogrenci-1",
+            "isaretce-unite_1_okulun_bolumleri-ogrenci-2"
+          ]
+        },
+        {
+          "id": "unite_1_okulun_bolumleri-ogretmen",
+          "label": "Öğretmen",
+          "unitId": "Ünite_1_Okulun_Bölümleri",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "kapali",
+                  "acik",
+                  "kapali",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.365,
+                  "y": 0.466
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_1_okulun_bolumleri-ogretmen-1"
+          ]
+        },
+        {
+          "id": "unite_1_okulun_bolumleri-idare",
+          "label": "İdare",
+          "unitId": "Ünite_1_Okulun_Bölümleri",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.497,
+                  "y": 0.465
+                },
+                "eller_arasi_mesafe": 0.184
+              },
+              {
+                "parmaklar": [
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.681,
+                  "y": 0.451
+                },
+                "eller_arasi_mesafe": 0.184
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_1_okulun_bolumleri-idare-1"
+          ]
+        },
+        {
+          "id": "unite_1_okulun_bolumleri-sinif",
+          "label": "Sınıf",
+          "unitId": "Ünite_1_Okulun_Bölümleri",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_1_okulun_bolumleri-sinif-1"
+          ]
+        },
+        {
+          "id": "unite_1_okulun_bolumleri-tahta",
+          "label": "Tahta",
+          "unitId": "Ünite_1_Okulun_Bölümleri",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_1_okulun_bolumleri-tahta-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Ünite_2_Günlük_Konuşmalar",
+      "title": "Ünite 2 Günlük Konuşmalar",
+      "empty": false,
+      "labels": [
+        {
+          "id": "unite_2_gunluk_konusmalar-adin_ne",
+          "label": "Adın Ne",
+          "unitId": "Ünite_2_Günlük_Konuşmalar",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "kapali",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.464,
+                  "y": 0.551
+                },
+                "eller_arasi_mesafe": 0.178
+              },
+              {
+                "parmaklar": [
+                  "acik",
+                  "kapali",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.641,
+                  "y": 0.54
+                },
+                "eller_arasi_mesafe": 0.178
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_2_gunluk_konusmalar-adin_ne-1"
+          ]
+        },
+        {
+          "id": "unite_2_gunluk_konusmalar-evet",
+          "label": "Evet",
+          "unitId": "Ünite_2_Günlük_Konuşmalar",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "kapali",
+                  "kapali",
+                  "kapali",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.301,
+                  "y": 0.823
+                },
+                "eller_arasi_mesafe": 0.455
+              },
+              {
+                "parmaklar": [
+                  "acik",
+                  "kapali",
+                  "kapali",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.754,
+                  "y": 0.774
+                },
+                "eller_arasi_mesafe": 0.455
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_2_gunluk_konusmalar-evet-1"
+          ]
+        },
+        {
+          "id": "unite_2_gunluk_konusmalar-gelmek",
+          "label": "Gelmek",
+          "unitId": "Ünite_2_Günlük_Konuşmalar",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.424,
+                  "y": 0.507
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_2_gunluk_konusmalar-gelmek-1"
+          ]
+        },
+        {
+          "id": "unite_2_gunluk_konusmalar-gitmek",
+          "label": "Gitmek",
+          "unitId": "Ünite_2_Günlük_Konuşmalar",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.613,
+                  "y": 0.363
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_2_gunluk_konusmalar-gitmek-1"
+          ]
+        },
+        {
+          "id": "unite_2_gunluk_konusmalar-gule_gule",
+          "label": "Güle Güle",
+          "unitId": "Ünite_2_Günlük_Konuşmalar",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.257,
+                  "y": 0.596
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_2_gunluk_konusmalar-gule_gule-1"
+          ]
+        },
+        {
+          "id": "unite_2_gunluk_konusmalar-gunaydin",
+          "label": "Günaydın",
+          "unitId": "Ünite_2_Günlük_Konuşmalar",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "kapali",
+                  "kapali",
+                  "kapali",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.427,
+                  "y": 0.628
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_2_gunluk_konusmalar-gunaydin-1"
+          ]
+        },
+        {
+          "id": "unite_2_gunluk_konusmalar-hayir",
+          "label": "Hayır",
+          "unitId": "Ünite_2_Günlük_Konuşmalar",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "acik",
+                  "kapali",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.557,
+                  "y": 0.61
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_2_gunluk_konusmalar-hayir-1"
+          ]
+        },
+        {
+          "id": "unite_2_gunluk_konusmalar-memnun_oldum",
+          "label": "Memnun Oldum",
+          "unitId": "Ünite_2_Günlük_Konuşmalar",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "kapali",
+                  "kapali",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.278,
+                  "y": 0.768
+                },
+                "eller_arasi_mesafe": 0.474
+              },
+              {
+                "parmaklar": [
+                  "kapali",
+                  "kapali",
+                  "acik",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.751,
+                  "y": 0.755
+                },
+                "eller_arasi_mesafe": 0.474
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_2_gunluk_konusmalar-memnun_oldum-1"
+          ]
+        },
+        {
+          "id": "unite_2_gunluk_konusmalar-merhaba",
+          "label": "Merhaba",
+          "unitId": "Ünite_2_Günlük_Konuşmalar",
+          "stageCount": 3,
+          "isDynamic": true,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.311,
+                  "y": 0.34
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ],
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.23,
+                  "y": 0.342
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ],
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.311,
+                  "y": 0.34
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_2_gunluk_konusmalar-merhaba-1",
+            "isaretce-unite_2_gunluk_konusmalar-merhaba-2",
+            "isaretce-unite_2_gunluk_konusmalar-merhaba-3"
+          ]
+        },
+        {
+          "id": "unite_2_gunluk_konusmalar-nasilsin",
+          "label": "Nasılsın",
+          "unitId": "Ünite_2_Günlük_Konuşmalar",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "kapali",
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.285,
+                  "y": 0.681
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_2_gunluk_konusmalar-nasilsin-1"
+          ]
+        },
+        {
+          "id": "unite_2_gunluk_konusmalar-tesekkur_ederim",
+          "label": "Teşekkür Ederim",
+          "unitId": "Ünite_2_Günlük_Konuşmalar",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.453,
+                  "y": 0.51
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_2_gunluk_konusmalar-tesekkur_ederim-1"
+          ]
+        },
+        {
+          "id": "unite_2_gunluk_konusmalar-iyi_aksamlar",
+          "label": "İyi Akşamlar",
+          "unitId": "Ünite_2_Günlük_Konuşmalar",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "kapali",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.384,
+                  "y": 0.604
+                },
+                "eller_arasi_mesafe": 0.298
+              },
+              {
+                "parmaklar": [
+                  "kapali",
+                  "kapali",
+                  "kapali",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.681,
+                  "y": 0.628
+                },
+                "eller_arasi_mesafe": 0.298
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_2_gunluk_konusmalar-iyi_aksamlar-1"
+          ]
+        },
+        {
+          "id": "unite_2_gunluk_konusmalar-iyiyim",
+          "label": "İyiyim",
+          "unitId": "Ünite_2_Günlük_Konuşmalar",
+          "stageCount": 2,
+          "isDynamic": true,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik",
+                  "acik"
+                ],
+                "konum": {
+                  "x": 0.257,
+                  "y": 0.706
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ],
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "acik",
+                  "kapali",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.35,
+                  "y": 0.614
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_2_gunluk_konusmalar-iyiyim-1",
+            "isaretce-unite_2_gunluk_konusmalar-iyiyim-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Ünite_3_Ailem_ve_Evim",
+      "title": "Ünite 3 Ailem ve Evim",
+      "empty": false,
+      "labels": [
+        {
+          "id": "unite_3_ailem_ve_evim-anne",
+          "label": "Anne",
+          "unitId": "Ünite_3_Ailem_ve_Evim",
+          "stageCount": 2,
+          "isDynamic": true,
+          "initialTemplates": [
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "acik",
+                  "acik",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.525,
+                  "y": 0.604
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ],
+            [
+              {
+                "parmaklar": [
+                  "acik",
+                  "acik",
+                  "kapali",
+                  "kapali",
+                  "kapali"
+                ],
+                "konum": {
+                  "x": 0.361,
+                  "y": 0.651
+                },
+                "eller_arasi_mesafe": -1
+              }
+            ]
+          ],
+          "referenceIds": [
+            "isaretce-unite_3_ailem_ve_evim-anne-1",
+            "isaretce-unite_3_ailem_ve_evim-anne-2"
+          ]
+        },
+        {
+          "id": "unite_3_ailem_ve_evim-masa",
+          "label": "Masa",
+          "unitId": "Ünite_3_Ailem_ve_Evim",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_3_ailem_ve_evim-masa-1"
+          ]
+        },
+        {
+          "id": "unite_3_ailem_ve_evim-baba",
+          "label": "Baba",
+          "unitId": "Ünite_3_Ailem_ve_Evim",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_3_ailem_ve_evim-baba-1"
+          ]
+        },
+        {
+          "id": "unite_3_ailem_ve_evim-kardes",
+          "label": "Kardeş",
+          "unitId": "Ünite_3_Ailem_ve_Evim",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_3_ailem_ve_evim-kardes-1"
+          ]
+        },
+        {
+          "id": "unite_3_ailem_ve_evim-ev",
+          "label": "Ev",
+          "unitId": "Ünite_3_Ailem_ve_Evim",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_3_ailem_ve_evim-ev-1"
+          ]
+        },
+        {
+          "id": "unite_3_ailem_ve_evim-oda",
+          "label": "Oda",
+          "unitId": "Ünite_3_Ailem_ve_Evim",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_3_ailem_ve_evim-oda-1"
+          ]
+        },
+        {
+          "id": "unite_3_ailem_ve_evim-yatak",
+          "label": "Yatak",
+          "unitId": "Ünite_3_Ailem_ve_Evim",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_3_ailem_ve_evim-yatak-1"
+          ]
+        },
+        {
+          "id": "unite_3_ailem_ve_evim-mutfak",
+          "label": "Mutfak",
+          "unitId": "Ünite_3_Ailem_ve_Evim",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_3_ailem_ve_evim-mutfak-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Ünite_4_Hayvanlar_ve_Bitkiler",
+      "title": "Ünite 4 Hayvanlar ve Bitkiler",
+      "empty": false,
+      "labels": [
+        {
+          "id": "unite_4_hayvanlar_ve_bitkiler-kedi",
+          "label": "Kedi",
+          "unitId": "Ünite_4_Hayvanlar_ve_Bitkiler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_4_hayvanlar_ve_bitkiler-kedi-1"
+          ]
+        },
+        {
+          "id": "unite_4_hayvanlar_ve_bitkiler-kopek",
+          "label": "Köpek",
+          "unitId": "Ünite_4_Hayvanlar_ve_Bitkiler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_4_hayvanlar_ve_bitkiler-kopek-1"
+          ]
+        },
+        {
+          "id": "unite_4_hayvanlar_ve_bitkiler-kus",
+          "label": "Kuş",
+          "unitId": "Ünite_4_Hayvanlar_ve_Bitkiler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_4_hayvanlar_ve_bitkiler-kus-1"
+          ]
+        },
+        {
+          "id": "unite_4_hayvanlar_ve_bitkiler-agac",
+          "label": "Ağaç",
+          "unitId": "Ünite_4_Hayvanlar_ve_Bitkiler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_4_hayvanlar_ve_bitkiler-agac-1"
+          ]
+        },
+        {
+          "id": "unite_4_hayvanlar_ve_bitkiler-cicek",
+          "label": "Çiçek",
+          "unitId": "Ünite_4_Hayvanlar_ve_Bitkiler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_4_hayvanlar_ve_bitkiler-cicek-1"
+          ]
+        },
+        {
+          "id": "unite_4_hayvanlar_ve_bitkiler-balik",
+          "label": "Balık",
+          "unitId": "Ünite_4_Hayvanlar_ve_Bitkiler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_4_hayvanlar_ve_bitkiler-balik-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Ünite_5_Yiyecek_ve_İçecekler",
+      "title": "Ünite 5 Yiyecek ve İçecekler",
+      "empty": false,
+      "labels": [
+        {
+          "id": "unite_5_yiyecek_ve_icecekler-su",
+          "label": "Su",
+          "unitId": "Ünite_5_Yiyecek_ve_İçecekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_5_yiyecek_ve_icecekler-su-1"
+          ]
+        },
+        {
+          "id": "unite_5_yiyecek_ve_icecekler-ekmek",
+          "label": "Ekmek",
+          "unitId": "Ünite_5_Yiyecek_ve_İçecekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_5_yiyecek_ve_icecekler-ekmek-1"
+          ]
+        },
+        {
+          "id": "unite_5_yiyecek_ve_icecekler-cay",
+          "label": "Çay",
+          "unitId": "Ünite_5_Yiyecek_ve_İçecekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_5_yiyecek_ve_icecekler-cay-1"
+          ]
+        },
+        {
+          "id": "unite_5_yiyecek_ve_icecekler-kahve",
+          "label": "Kahve",
+          "unitId": "Ünite_5_Yiyecek_ve_İçecekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_5_yiyecek_ve_icecekler-kahve-1"
+          ]
+        },
+        {
+          "id": "unite_5_yiyecek_ve_icecekler-elma",
+          "label": "Elma",
+          "unitId": "Ünite_5_Yiyecek_ve_İçecekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_5_yiyecek_ve_icecekler-elma-1"
+          ]
+        },
+        {
+          "id": "unite_5_yiyecek_ve_icecekler-yemek",
+          "label": "Yemek",
+          "unitId": "Ünite_5_Yiyecek_ve_İçecekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_5_yiyecek_ve_icecekler-yemek-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Ünite_6_Giyecekler",
+      "title": "Ünite 6 Giyecekler",
+      "empty": false,
+      "labels": [
+        {
+          "id": "unite_6_giyecekler-ayakkabi",
+          "label": "Ayakkabı",
+          "unitId": "Ünite_6_Giyecekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_6_giyecekler-ayakkabi-1"
+          ]
+        },
+        {
+          "id": "unite_6_giyecekler-elbise",
+          "label": "Elbise",
+          "unitId": "Ünite_6_Giyecekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_6_giyecekler-elbise-1"
+          ]
+        },
+        {
+          "id": "unite_6_giyecekler-pantolon",
+          "label": "Pantolon",
+          "unitId": "Ünite_6_Giyecekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_6_giyecekler-pantolon-1"
+          ]
+        },
+        {
+          "id": "unite_6_giyecekler-gomlek",
+          "label": "Gömlek",
+          "unitId": "Ünite_6_Giyecekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_6_giyecekler-gomlek-1"
+          ]
+        },
+        {
+          "id": "unite_6_giyecekler-sapka",
+          "label": "Şapka",
+          "unitId": "Ünite_6_Giyecekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_6_giyecekler-sapka-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Ünite_7_Meslekler",
+      "title": "Ünite 7 Meslekler",
+      "empty": false,
+      "labels": [
+        {
+          "id": "unite_7_meslekler-doktor",
+          "label": "Doktor",
+          "unitId": "Ünite_7_Meslekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_7_meslekler-doktor-1"
+          ]
+        },
+        {
+          "id": "unite_7_meslekler-polis",
+          "label": "Polis",
+          "unitId": "Ünite_7_Meslekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_7_meslekler-polis-1"
+          ]
+        },
+        {
+          "id": "unite_7_meslekler-avukat",
+          "label": "Avukat",
+          "unitId": "Ünite_7_Meslekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_7_meslekler-avukat-1"
+          ]
+        },
+        {
+          "id": "unite_7_meslekler-muhendis",
+          "label": "Mühendis",
+          "unitId": "Ünite_7_Meslekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_7_meslekler-muhendis-1"
+          ]
+        },
+        {
+          "id": "unite_7_meslekler-hemsire",
+          "label": "Hemşire",
+          "unitId": "Ünite_7_Meslekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_7_meslekler-hemsire-1"
+          ]
+        },
+        {
+          "id": "unite_7_meslekler-ogretmen",
+          "label": "Öğretmen",
+          "unitId": "Ünite_7_Meslekler",
+          "stageCount": 1,
+          "isDynamic": false,
+          "initialTemplates": [],
+          "referenceIds": [
+            "isaretce-unite_7_meslekler-ogretmen-1"
+          ]
+        }
+      ]
+    }
+  ]
+}
